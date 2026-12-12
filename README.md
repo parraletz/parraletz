@@ -1,11 +1,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,100:F0956F&height=200&section=header&text=Alex%20Parra&fontSize=44&fontColor=141413&desc=Platform%20Engineer%20%E2%80%A2%20SRE%20%E2%80%A2%20Mexico%20%F0%9F%87%B2%F0%9F%87%BD&descSize=16&descColor=FAF9F5&animation=fadeIn" width="100%" alt="Alex Parra — Platform Engineer · SRE · Mexico"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=700&color=F0956F&center=true&vCenter=true&width=560&height=50&lines=Platform+Engineer;Site+Reliability+Engineer;Cloud+Native+Advocate;Kubernetes+Contributor" alt="Platform Engineer · Site Reliability Engineer · Cloud Native Advocate · Kubernetes Contributor"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=700&color=F0956F&center=true&vCenter=true&width=560&height=50&lines=Platform+Engineer;Site+Reliability+Engineer;Cloud+Native+Advocate;Kubernetes+Contributor;AI+Agents+%26+MCP" alt="Platform Engineer · Site Reliability Engineer · Cloud Native Advocate · Kubernetes Contributor · AI Agents & MCP"/>
 </p>
 
 <p align="center">
-  <a href="https://parraletz.space"><img src="https://img.shields.io/badge/-parraletz.space-141413?style=for-the-badge&labelColor=141413&logo=googlechrome&logoColor=D97757" alt="Website"/></a>
+  <a href="https://parraletz.dev"><img src="https://img.shields.io/badge/-parraletz.dev-141413?style=for-the-badge&labelColor=141413&logo=googlechrome&logoColor=D97757" alt="Website"/></a>
+  <a href="https://github.com/parraletz"><img src="https://img.shields.io/badge/-GitHub-141413?style=for-the-badge&labelColor=141413&logo=github&logoColor=E8E6DC" alt="GitHub"/></a>
   <a href="https://www.linkedin.com/in/parraletz"><img src="https://img.shields.io/badge/-LinkedIn-141413?style=for-the-badge&labelColor=141413&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjNkE5QkNDIiBkPSJNMTE2IDNIMTJhOC45MSA4LjkxIDAgMDAtOSA4Ljh2MTA0LjQyYTguOTEgOC45MSAwIDAwOSA4Ljc4aDEwNGE4LjkzIDguOTMgMCAwMDktOC44MVYxMS43N0E4LjkzIDguOTMgMCAwMDExNiAzeiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0yMS4wNiA0OC43M2gxOC4xMVYxMDdIMjEuMDZ6bTkuMDYtMjlhMTAuNSAxMC41IDAgMTEtMTAuNSAxMC40OSAxMC41IDEwLjUgMCAwMTEwLjUtMTAuNDlNNTAuNTMgNDguNzNoMTcuMzZ2OGguMjRjMi40Mi00LjU4IDguMzItOS40MSAxNy4xMy05LjQxQzEwMy42IDQ3LjI4IDEwNyA1OS4zNSAxMDcgNzV2MzJIODguODlWNzguNjVjMC02Ljc1LS4xMi0xNS40NC05LjQxLTE1LjQ0cy0xMC44NyA3LjM2LTEwLjg3IDE1VjEwN0g1MC41M3oiLz48L3N2Zz4=" alt="LinkedIn"/></a>
   <a href="https://x.com/parraletz"><img src="https://img.shields.io/badge/-X-141413?style=for-the-badge&labelColor=141413&logo=x&logoColor=E8E6DC" alt="X (Twitter)"/></a>
   <a href="https://dev.to/parraletz"><img src="https://img.shields.io/badge/-dev.to-141413?style=for-the-badge&labelColor=141413&logo=dev.to&logoColor=B6D94C" alt="dev.to"/></a>
@@ -15,21 +16,42 @@
   <a href="mailto:parraletz@gmail.com"><img src="https://img.shields.io/badge/-parraletz@gmail.com-141413?style=for-the-badge&labelColor=141413&logo=gmail&logoColor=E86F9A" alt="Email"/></a>
 </p>
 
-## 🧑‍💻 About me
+## 🌵 About me
 
-- 🌱 Currently learning **NestJS**, **Generative AI** and **Rust**
-- 👯 Contributing to [Kubernetes](https://github.com/kubernetes/website) — translating the documentation into Spanish
+```bash
+$ whoami
+Platform Engineer · Querétaro, México 🇲🇽
+
+$ cat ~/profile.toml
+focus    = ["Kubernetes", "AWS", "GitOps", "Observability", "Developer Experience"]
+ai       = ["MCP", "AI Agents", "Amazon Bedrock", "kagent", "MLOps"]
+learning = ["NestJS", "Generative AI", "Rust"]
+linux    = "10+ years of GNU/Linux · a bias for automation"
+palette  = "Penamiller — the sunset between Peñamiller and Pinal de Amoles"
+motto    = "Res publica non dominetur"
+```
+
+- 👯 [Kubernetes contributor](https://github.com/kubernetes/website) — translating the documentation into Spanish
 - 🎙️ Organizer of [Cloud Native Querétaro](https://community.cncf.io/cloud-native-queretaro/)
-- 💬 Ask me about **AWS, Azure, GCP, Kubernetes, DevOps, SRE, Observability, Linux, TypeScript, Python**
-- ✍️ I write on [community.aws](https://community.aws/@parraletz), [dev.to](https://dev.to/parraletz) and [my blog](https://parraletz.space/blog)
-- 🗂️ All of my projects are at [parraletz.space/projects](https://parraletz.space/projects)
-- 📄 Résumé at [parraletz.space/resume](https://parraletz.space/resume)
-- 📫 Reach me at [parraletz@gmail.com](mailto:parraletz@gmail.com)
+- 💬 Ask me about **Kubernetes · AWS · SRE · Observability · AI Agents & MCP · TypeScript · Python · Linux**
+- ✍️ Writing at [parraletz.dev/blog](https://parraletz.dev/blog), [community.aws](https://community.aws/@parraletz) and [dev.to](https://dev.to/parraletz)
+- 📄 CV at [parraletz.dev/cv](https://parraletz.dev/cv) · 📫 [parraletz@gmail.com](mailto:parraletz@gmail.com)
 
 <!-- BLOG-POST-LIST:START -->
 <!-- BLOG-POST-LIST:END -->
 
 ## 🧰 Tech stack
+
+**🤖 AI & Agents**
+
+![MCP](https://img.shields.io/badge/-MCP-141413?style=flat-square&labelColor=141413&logo=modelcontextprotocol&logoColor=E8E6DC)
+![Strands Agents](https://img.shields.io/badge/-Strands%20Agents-141413?style=flat-square&labelColor=141413&logo=data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSIjRkFGOUY1IiBkPSJNMzYuMzc5IDUzLjY0YzAgMS41Ni4xNjggMi44MjUuNDY1IDMuNzUuMzM2LjkyNi43NTggMS45MzggMS4zNDcgMy4wMzIuMjA3LjMzNi4yOTMuNjcyLjI5My45NjkgMCAuNDE4LS4yNTQuODQtLjggMS4yNjFsLTIuNjUzIDEuNzdjLS4zNzkuMjUtLjc1OC4zNzktMS4wOTMuMzc5LS40MjIgMC0uODQ0LS4yMTEtMS4yNjYtLjU5YTEzLjI4IDEzLjI4IDAgMCAxLTEuNTE2LTEuOTggMzQuMTUzIDM0LjE1MyAwIDAgMS0xLjMwNC0yLjQ4NWMtMy4yODIgMy44NzUtNy40MSA1LjgxMy0xMi4zOCA1LjgxMy0zLjUzNSAwLTYuMzU1LTEuMDEyLTguNDIxLTMuMDMyLTIuMDYzLTIuMDIzLTMuMTE0LTQuNzE4LTMuMTE0LTguMDg2IDAtMy41NzggMS4yNjItNi40ODQgMy44MzMtOC42NzEgMi41NjYtMi4xOTIgNS45NzYtMy4yODYgMTAuMzE2LTMuMjg2IDEuNDMgMCAyLjkwMi4xMjUgNC40Ni4zMzYgMS41Ni4yMTEgMy4xNjEuNTQ3IDQuODQ1LjkyNnYtMy4wNzRjMC0zLjItLjY3Ni01LjQzLTEuOTgtNi43MzRDMjYuMDYxIDMyLjYzMyAyMy43ODggMzIgMjAuNTQ2IDMyYy0xLjQ3MyAwLTIuOTg4LjE2OC00LjU0Ny41NDdhMzMuNDE2IDMzLjQxNiAwIDAgMC00LjU0NyAxLjQzM2MtLjY3Ni4yOTMtMS4xOC40NjEtMS40NzMuNTQ3LS4yOTYuMDgyLS41MDcuMTI1LS42NzUuMTI1LS41OSAwLS44ODMtLjQyMi0uODgzLTEuMzA0di0yLjA2M2MwLS42NzYuMDgyLTEuMTguMjkzLTEuNDc2LjIxLS4yOTMuNTktLjU4NiAxLjE4LS44ODMgMS40NzItLjc1OCAzLjI0Mi0xLjM5IDUuMzA0LTEuODk1IDIuMDYzLS41NDcgNC4yNTQtLjggNi41Ny0uOCA1LjAwOCAwIDguNjcyIDEuMTM2IDExLjAzMiAzLjQxIDIuMzE2IDIuMjczIDMuNDkyIDUuNzI2IDMuNDkyIDEwLjM1OXYxMy42NFptLTE3LjA5NCA2LjQwM2MxLjM4NyAwIDIuODItLjI1NCA0LjMzNi0uNzU4IDEuNTE2LS41MDggMi44NjMtMS40MzMgNC0yLjY5NS42NzItLjggMS4xOC0xLjY4NCAxLjQzLTIuNjk1LjI1NC0xLjAxMi40MjItMi4yMy40MjItMy42NjV2LTEuNzY1YTM0LjQwMSAzNC40MDEgMCAwIDAtMy44NzEtLjcxOSAzMS44MTYgMzEuODE2IDAgMCAwLTMuOTYxLS4yNWMtMi44MiAwLTQuODgzLjU0Ny02LjI3NCAxLjY4NC0xLjM4NyAxLjEzNi0yLjA2MiAyLjczNC0yLjA2MiA0Ljg0IDAgMS45OC41MDQgMy40NTMgMS41NTggNC40NjQgMS4wMTIgMS4wNTEgMi40ODUgMS41NTkgNC40MjIgMS41NTlabTMzLjgwOSA0LjU0N2MtLjc1OCAwLTEuMjYyLS4xMjUtMS41OTgtLjQyMi0uMzQtLjI1NC0uNjMzLS44NC0uODg3LTEuNjRMNDAuNzE1IDI5Ljk4Yy0uMjUtLjg0My0uMzgtMS4zOS0uMzgtMS42ODcgMC0uNjcyLjMzNy0xLjA1IDEuMDEzLTEuMDVoNC4xMjVjLjggMCAxLjM0Ny4xMjQgMS42NDQuNDIxLjMzNi4yNS41OS44NC44NCAxLjY0bDcuMDc0IDI3Ljg3NiA2LjU3LTI3Ljg3NWMuMjA4LS44NC40NjItMS4zOS43OTctMS42NC4zNC0uMjU1LjkzLS40MjMgMS42ODgtLjQyM2gzLjM2N2MuOCAwIDEuMzQ4LjEyNSAxLjY4NC40MjIuMzM2LjI1LjYzMy44NC44IDEuNjRsNi42NTMgMjguMjEyIDcuMjg1LTI4LjIxMWMuMjUtLjg0LjU0Ny0xLjM5Ljg0LTEuNjQuMzM2LS4yNTUuODg3LS40MjMgMS42NDQtLjQyM2gzLjkxNGMuNjc2IDAgMS4wNTUuMzM2IDEuMDU1IDEuMDUxIDAgLjIxLS4wNDMuNDIyLS4wODYuNjc2LS4wNDMuMjU0LS4xMjUuNTktLjI5MyAxLjA1TDgwLjgwMSA2Mi41N2MtLjI1NC44NC0uNTQ3IDEuMzg3LS44ODcgMS42NC0uMzM2LjI1NS0uODgzLjQyMy0xLjU5OC40MjNoLTMuNjJjLS44MDEgMC0xLjM0OC0uMTMtMS42ODQtLjQyMi0uMzQtLjI5Ny0uNjMzLS44NDQtLjgwMS0xLjY4NGwtNi41MjctMjcuMTYtNi40ODUgMjcuMTE3Yy0uMjEuODQ0LS40NiAxLjM5MS0uOCAxLjY4NC0uMzM3LjI5Ny0uOTI2LjQyMi0xLjY4NC40MjJabTU0LjEwNSAxLjEzN2MtMi4xODcgMC00LjM3OS0uMjU0LTYuNDg0LS43NTgtMi4xMDYtLjUwNC0zLjc0Ni0xLjA1NS00Ljg0LTEuNjg0LS42NzYtLjM3OS0xLjEzNy0uOC0xLjMwNS0xLjE4YTIuOTE5IDIuOTE5IDAgMCAxLS4yNTQtMS4xOHYtMi4xNDhjMC0uODgyLjMzNi0xLjMwNC45Ny0xLjMwNC4yNSAwIC41MDMuMDQzLjc1Ny4xMjkuMjUuMDgyLjYyOS4yNSAxLjA1LjQxOGEyMy4xMDIgMjMuMTAyIDAgMCAwIDQuNjM0IDEuNDc2YzEuNjgzLjMzNiAzLjMyNC41MDQgNS4wMTEuNTA0IDIuNjUzIDAgNC43MTUtLjQ2NSA2LjE0NS0xLjM5IDEuNDMzLS45MjYgMi4xOTEtMi4yNzQgMi4xOTEtNCAwLTEuMTgtLjM3OS0yLjE0NS0xLjEzNi0yLjk0Ni0uNzU4LS44LTIuMTkyLTEuNTE2LTQuMjU0LTIuMTkxbC02LjEwNi0xLjg5NWMtMy4wNzQtLjk2OS01LjM0OC0yLjM5OC02LjczNC00LjI5My0xLjM5LTEuODU1LTIuMTA2LTMuOTE4LTIuMTA2LTYuMTA1IDAtMS43Ny4zOC0zLjMyOCAxLjEzNy00LjY3NmExMC44MjkgMTAuODI5IDAgMCAxIDMuMDMxLTMuNDUzYzEuMjYyLS45NjUgMi42OTYtMS42ODQgNC4zOC0yLjE4OCAxLjY4My0uNTA0IDMuNDUyLS43MTUgNS4zMDQtLjcxNS45MjYgMCAxLjg5NC4wNDMgMi44Mi4xNjguOTY5LjEyNSAxLjg1Mi4yOTMgMi43MzguNDYxLjg0LjIxMSAxLjY0MS40MjIgMi4zOTkuNjc2Ljc1OC4yNTQgMS4zNDguNTA0IDEuNzcuNzU4LjU5LjMzNiAxLjAxMS42NzIgMS4yNjEgMS4wNS4yNTQuMzQuMzc5LjgwMi4zNzkgMS4zOTF2MS45OGMwIC44ODQtLjMzNiAxLjM0OC0uOTY5IDEuMzQ4LS4zMzYgMC0uODgzLS4xNzEtMS41OTctLjUwNy0yLjQwMy0xLjA5NC01LjA5OC0xLjY0MS04LjA4Ni0xLjY0MS0yLjM5OSAwLTQuMjkzLjM3OS01LjU5OCAxLjE4LTEuMzA5Ljc5Ny0xLjk4IDIuMDItMS45OCAzLjc0NiAwIDEuMTguNDIxIDIuMTkxIDEuMjYxIDIuOTg4Ljg0NC44IDIuNDAzIDEuNjAyIDQuNjMzIDIuMzE2bDUuOTggMS44OTVjMy4wMzIuOTY5IDUuMjIgMi4zMTYgNi41MjQgNC4wNDMgMS4zMDUgMS43MjcgMS45MzggMy43MDcgMS45MzggNS44OTUgMCAxLjgxMi0uMzggMy40NTMtMS4wOTQgNC44ODItLjc1OCAxLjQzNC0xLjc3IDIuNjk2LTMuMDc0IDMuNzA3LTEuMzA1IDEuMDUxLTIuODY0IDEuODA5LTQuNjcyIDIuMzYtMS44OTUuNTg2LTMuODc1Ljg4My02LjAyNC44ODNabTAgMCIvPjxwYXRoIGZpbGw9IiNGMDk1NkYiIGQ9Ik0xMTggNzMuMzQ4Yy00LjQzMi4wNjMtOS42NjQgMS4wNTItMTMuNjIxIDMuODMyLTEuMjIzLjg4My0xLjAxMiAyLjA2Mi4zMzYgMS44OTQgNC41MDgtLjU0NyAxNC40NC0xLjcyNiAxNi4yMS41NDcgMS43NyAyLjIzLTEuOTc2IDExLjYyLTMuNjYzIDE1Ljc5LS41MDQgMS4yNi41OSAxLjc2OSAxLjcyNi44IDcuNDEtNi4yMzEgOS4zNDgtMTkuMjQyIDcuODMyLTIxLjEzNy0uNzU3LS45MjUtNC4zODgtMS43OS04LjgyLTEuNzI2ek0xLjYzIDc1Ljg1OWMtLjkyNy4xMTYtMS4zNDcgMS4yMzYtLjM2OCAyLjEyMSAxNi41MDggMTQuOTAyIDM4LjM1OSAyMy44NzIgNjIuNjEzIDIzLjg3MiAxNy4zMDUgMCAzNy40My01LjQzIDUxLjI4MS0xNS42NiAyLjI3My0xLjY4OC4yOTctNC4yNTQtMi4wMi0zLjIwNC0xNS41MzQgNi41Ny0zMi40MjEgOS43Ny00Ny43ODggOS43Ny0yMi43NzggMC00NC44LTYuMjczLTYyLjY1My0xNi42MzMtLjM5LS4yMzEtLjc1NS0uMzA0LTEuMDY0LS4yNjZ6Ii8+PC9zdmc+)
+![Anthropic](https://img.shields.io/badge/-Anthropic-141413?style=flat-square&labelColor=141413&logo=anthropic&logoColor=D97757)
+![Amazon Bedrock](https://img.shields.io/badge/-Amazon%20Bedrock-141413?style=flat-square&labelColor=141413&logo=data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSIjRkFGOUY1IiBkPSJNMzYuMzc5IDUzLjY0YzAgMS41Ni4xNjggMi44MjUuNDY1IDMuNzUuMzM2LjkyNi43NTggMS45MzggMS4zNDcgMy4wMzIuMjA3LjMzNi4yOTMuNjcyLjI5My45NjkgMCAuNDE4LS4yNTQuODQtLjggMS4yNjFsLTIuNjUzIDEuNzdjLS4zNzkuMjUtLjc1OC4zNzktMS4wOTMuMzc5LS40MjIgMC0uODQ0LS4yMTEtMS4yNjYtLjU5YTEzLjI4IDEzLjI4IDAgMCAxLTEuNTE2LTEuOTggMzQuMTUzIDM0LjE1MyAwIDAgMS0xLjMwNC0yLjQ4NWMtMy4yODIgMy44NzUtNy40MSA1LjgxMy0xMi4zOCA1LjgxMy0zLjUzNSAwLTYuMzU1LTEuMDEyLTguNDIxLTMuMDMyLTIuMDYzLTIuMDIzLTMuMTE0LTQuNzE4LTMuMTE0LTguMDg2IDAtMy41NzggMS4yNjItNi40ODQgMy44MzMtOC42NzEgMi41NjYtMi4xOTIgNS45NzYtMy4yODYgMTAuMzE2LTMuMjg2IDEuNDMgMCAyLjkwMi4xMjUgNC40Ni4zMzYgMS41Ni4yMTEgMy4xNjEuNTQ3IDQuODQ1LjkyNnYtMy4wNzRjMC0zLjItLjY3Ni01LjQzLTEuOTgtNi43MzRDMjYuMDYxIDMyLjYzMyAyMy43ODggMzIgMjAuNTQ2IDMyYy0xLjQ3MyAwLTIuOTg4LjE2OC00LjU0Ny41NDdhMzMuNDE2IDMzLjQxNiAwIDAgMC00LjU0NyAxLjQzM2MtLjY3Ni4yOTMtMS4xOC40NjEtMS40NzMuNTQ3LS4yOTYuMDgyLS41MDcuMTI1LS42NzUuMTI1LS41OSAwLS44ODMtLjQyMi0uODgzLTEuMzA0di0yLjA2M2MwLS42NzYuMDgyLTEuMTguMjkzLTEuNDc2LjIxLS4yOTMuNTktLjU4NiAxLjE4LS44ODMgMS40NzItLjc1OCAzLjI0Mi0xLjM5IDUuMzA0LTEuODk1IDIuMDYzLS41NDcgNC4yNTQtLjggNi41Ny0uOCA1LjAwOCAwIDguNjcyIDEuMTM2IDExLjAzMiAzLjQxIDIuMzE2IDIuMjczIDMuNDkyIDUuNzI2IDMuNDkyIDEwLjM1OXYxMy42NFptLTE3LjA5NCA2LjQwM2MxLjM4NyAwIDIuODItLjI1NCA0LjMzNi0uNzU4IDEuNTE2LS41MDggMi44NjMtMS40MzMgNC0yLjY5NS42NzItLjggMS4xOC0xLjY4NCAxLjQzLTIuNjk1LjI1NC0xLjAxMi40MjItMi4yMy40MjItMy42NjV2LTEuNzY1YTM0LjQwMSAzNC40MDEgMCAwIDAtMy44NzEtLjcxOSAzMS44MTYgMzEuODE2IDAgMCAwLTMuOTYxLS4yNWMtMi44MiAwLTQuODgzLjU0Ny02LjI3NCAxLjY4NC0xLjM4NyAxLjEzNi0yLjA2MiAyLjczNC0yLjA2MiA0Ljg0IDAgMS45OC41MDQgMy40NTMgMS41NTggNC40NjQgMS4wMTIgMS4wNTEgMi40ODUgMS41NTkgNC40MjIgMS41NTlabTMzLjgwOSA0LjU0N2MtLjc1OCAwLTEuMjYyLS4xMjUtMS41OTgtLjQyMi0uMzQtLjI1NC0uNjMzLS44NC0uODg3LTEuNjRMNDAuNzE1IDI5Ljk4Yy0uMjUtLjg0My0uMzgtMS4zOS0uMzgtMS42ODcgMC0uNjcyLjMzNy0xLjA1IDEuMDEzLTEuMDVoNC4xMjVjLjggMCAxLjM0Ny4xMjQgMS42NDQuNDIxLjMzNi4yNS41OS44NC44NCAxLjY0bDcuMDc0IDI3Ljg3NiA2LjU3LTI3Ljg3NWMuMjA4LS44NC40NjItMS4zOS43OTctMS42NC4zNC0uMjU1LjkzLS40MjMgMS42ODgtLjQyM2gzLjM2N2MuOCAwIDEuMzQ4LjEyNSAxLjY4NC40MjIuMzM2LjI1LjYzMy44NC44IDEuNjRsNi42NTMgMjguMjEyIDcuMjg1LTI4LjIxMWMuMjUtLjg0LjU0Ny0xLjM5Ljg0LTEuNjQuMzM2LS4yNTUuODg3LS40MjMgMS42NDQtLjQyM2gzLjkxNGMuNjc2IDAgMS4wNTUuMzM2IDEuMDU1IDEuMDUxIDAgLjIxLS4wNDMuNDIyLS4wODYuNjc2LS4wNDMuMjU0LS4xMjUuNTktLjI5MyAxLjA1TDgwLjgwMSA2Mi41N2MtLjI1NC44NC0uNTQ3IDEuMzg3LS44ODcgMS42NC0uMzM2LjI1NS0uODgzLjQyMy0xLjU5OC40MjNoLTMuNjJjLS44MDEgMC0xLjM0OC0uMTMtMS42ODQtLjQyMi0uMzQtLjI5Ny0uNjMzLS44NDQtLjgwMS0xLjY4NGwtNi41MjctMjcuMTYtNi40ODUgMjcuMTE3Yy0uMjEuODQ0LS40NiAxLjM5MS0uOCAxLjY4NC0uMzM3LjI5Ny0uOTI2LjQyMi0xLjY4NC40MjJabTU0LjEwNSAxLjEzN2MtMi4xODcgMC00LjM3OS0uMjU0LTYuNDg0LS43NTgtMi4xMDYtLjUwNC0zLjc0Ni0xLjA1NS00Ljg0LTEuNjg0LS42NzYtLjM3OS0xLjEzNy0uOC0xLjMwNS0xLjE4YTIuOTE5IDIuOTE5IDAgMCAxLS4yNTQtMS4xOHYtMi4xNDhjMC0uODgyLjMzNi0xLjMwNC45Ny0xLjMwNC4yNSAwIC41MDMuMDQzLjc1Ny4xMjkuMjUuMDgyLjYyOS4yNSAxLjA1LjQxOGEyMy4xMDIgMjMuMTAyIDAgMCAwIDQuNjM0IDEuNDc2YzEuNjgzLjMzNiAzLjMyNC41MDQgNS4wMTEuNTA0IDIuNjUzIDAgNC43MTUtLjQ2NSA2LjE0NS0xLjM5IDEuNDMzLS45MjYgMi4xOTEtMi4yNzQgMi4xOTEtNCAwLTEuMTgtLjM3OS0yLjE0NS0xLjEzNi0yLjk0Ni0uNzU4LS44LTIuMTkyLTEuNTE2LTQuMjU0LTIuMTkxbC02LjEwNi0xLjg5NWMtMy4wNzQtLjk2OS01LjM0OC0yLjM5OC02LjczNC00LjI5My0xLjM5LTEuODU1LTIuMTA2LTMuOTE4LTIuMTA2LTYuMTA1IDAtMS43Ny4zOC0zLjMyOCAxLjEzNy00LjY3NmExMC44MjkgMTAuODI5IDAgMCAxIDMuMDMxLTMuNDUzYzEuMjYyLS45NjUgMi42OTYtMS42ODQgNC4zOC0yLjE4OCAxLjY4My0uNTA0IDMuNDUyLS43MTUgNS4zMDQtLjcxNS45MjYgMCAxLjg5NC4wNDMgMi44Mi4xNjguOTY5LjEyNSAxLjg1Mi4yOTMgMi43MzguNDYxLjg0LjIxMSAxLjY0MS40MjIgMi4zOTkuNjc2Ljc1OC4yNTQgMS4zNDguNTA0IDEuNzcuNzU4LjU5LjMzNiAxLjAxMS42NzIgMS4yNjEgMS4wNS4yNTQuMzQuMzc5LjgwMi4zNzkgMS4zOTF2MS45OGMwIC44ODQtLjMzNiAxLjM0OC0uOTY5IDEuMzQ4LS4zMzYgMC0uODgzLS4xNzEtMS41OTctLjUwNy0yLjQwMy0xLjA5NC01LjA5OC0xLjY0MS04LjA4Ni0xLjY0MS0yLjM5OSAwLTQuMjkzLjM3OS01LjU5OCAxLjE4LTEuMzA5Ljc5Ny0xLjk4IDIuMDItMS45OCAzLjc0NiAwIDEuMTguNDIxIDIuMTkxIDEuMjYxIDIuOTg4Ljg0NC44IDIuNDAzIDEuNjAyIDQuNjMzIDIuMzE2bDUuOTggMS44OTVjMy4wMzIuOTY5IDUuMjIgMi4zMTYgNi41MjQgNC4wNDMgMS4zMDUgMS43MjcgMS45MzggMy43MDcgMS45MzggNS44OTUgMCAxLjgxMi0uMzggMy40NTMtMS4wOTQgNC44ODItLjc1OCAxLjQzNC0xLjc3IDIuNjk2LTMuMDc0IDMuNzA3LTEuMzA1IDEuMDUxLTIuODY0IDEuODA5LTQuNjcyIDIuMzYtMS44OTUuNTg2LTMuODc1Ljg4My02LjAyNC44ODNabTAgMCIvPjxwYXRoIGZpbGw9IiNGMDk1NkYiIGQ9Ik0xMTggNzMuMzQ4Yy00LjQzMi4wNjMtOS42NjQgMS4wNTItMTMuNjIxIDMuODMyLTEuMjIzLjg4My0xLjAxMiAyLjA2Mi4zMzYgMS44OTQgNC41MDgtLjU0NyAxNC40NC0xLjcyNiAxNi4yMS41NDcgMS43NyAyLjIzLTEuOTc2IDExLjYyLTMuNjYzIDE1Ljc5LS41MDQgMS4yNi41OSAxLjc2OSAxLjcyNi44IDcuNDEtNi4yMzEgOS4zNDgtMTkuMjQyIDcuODMyLTIxLjEzNy0uNzU3LS45MjUtNC4zODgtMS43OS04LjgyLTEuNzI2ek0xLjYzIDc1Ljg1OWMtLjkyNy4xMTYtMS4zNDcgMS4yMzYtLjM2OCAyLjEyMSAxNi41MDggMTQuOTAyIDM4LjM1OSAyMy44NzIgNjIuNjEzIDIzLjg3MiAxNy4zMDUgMCAzNy40My01LjQzIDUxLjI4MS0xNS42NiAyLjI3My0xLjY4OC4yOTctNC4yNTQtMi4wMi0zLjIwNC0xNS41MzQgNi41Ny0zMi40MjEgOS43Ny00Ny43ODggOS43Ny0yMi43NzggMC00NC44LTYuMjczLTYyLjY1My0xNi42MzMtLjM5LS4yMzEtLjc1NS0uMzA0LTEuMDY0LS4yNjZ6Ii8+PC9zdmc+)
+![kagent](https://img.shields.io/badge/-kagent-141413?style=flat-square&labelColor=141413)
+![Qwen](https://img.shields.io/badge/-Qwen-141413?style=flat-square&labelColor=141413&logo=qwen&logoColor=9D8CF0)
+![Ollama](https://img.shields.io/badge/-Ollama-141413?style=flat-square&labelColor=141413&logo=ollama&logoColor=E8E6DC)
+![MLOps](https://img.shields.io/badge/-MLOps-141413?style=flat-square&labelColor=141413)
 
 **☁️ Cloud & Platform**
 
@@ -62,23 +84,10 @@
 ![Jenkins](https://img.shields.io/badge/-Jenkins-141413?style=flat-square&labelColor=141413&logo=jenkins&logoColor=D97757)
 ![CircleCI](https://img.shields.io/badge/-CircleCI-141413?style=flat-square&labelColor=141413&logo=circleci&logoColor=E8E6DC)
 
-## 📊 GitHub stats
-
-<p align="center">
-  <img width="53%" src="https://github-readme-stats.vercel.app/api?username=parraletz&show_icons=true&hide_border=true&locale=en&bg_color=141413&title_color=F0956F&icon_color=3FB8A4&text_color=E8E6DC&ring_color=D97757" alt="GitHub Stats"/>
-  <img width="33%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parraletz&layout=compact&hide_border=true&locale=en&bg_color=141413&title_color=F0956F&text_color=E8E6DC" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=parraletz&hide_border=true&background=141413&stroke=262624&ring=D97757&fire=F0956F&currStreakNum=FAF9F5&currStreakLabel=F0956F&sideNums=FAF9F5&sideLabels=E8E6DC&dates=C9C6BB" alt="GitHub Streak"/>
-</p>
+## 📈 Contributions
 
 <p align="center">
   <img width="88%" src="https://ghchart.rshah.org/D97757/parraletz" alt="Contribution Chart"/>
-</p>
-
-<p align="center">
-  <i>Automate everything. Observe all the things.</i> ☁️
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,100:F0956F&height=110&section=footer&animation=fadeIn" width="100%" alt="footer"/>
