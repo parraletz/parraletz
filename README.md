@@ -31,11 +31,12 @@ palette  = "Penamiller — the sunset between Peñamiller and Pinal de Amoles"
 motto    = "Res publica non dominetur"
 ```
 
-- 👯 [Kubernetes contributor](https://github.com/kubernetes/website) — translating the documentation into Spanish
-- 🎙️ Organizer of [Cloud Native Querétaro](https://community.cncf.io/cloud-native-queretaro/)
-- 💬 Ask me about **Kubernetes · AWS · SRE · Observability · AI Agents & MCP · TypeScript · Python · Linux**
-- ✍️ Writing at [parraletz.dev/blog](https://parraletz.dev/blog), [community.aws](https://community.aws/@parraletz) and [dev.to](https://dev.to/parraletz)
-- 📄 CV at [parraletz.dev/cv](https://parraletz.dev/cv) · 📫 [parraletz@gmail.com](mailto:parraletz@gmail.com)
+**contributing** → [Kubernetes docs](https://github.com/kubernetes/website) · Spanish translation<br>
+**community** → Organizer, [Cloud Native Querétaro](https://community.cncf.io/cloud-native-queretaro/)<br>
+**writing** → [blog](https://parraletz.dev/blog) · [AWS](https://community.aws/@parraletz) · [dev.to](https://dev.to/parraletz)<br>
+**contact** → [CV](https://parraletz.dev/cv) · [email](mailto:parraletz@gmail.com)
+
+**Topics:** Kubernetes · AWS · SRE · Observability · AI Agents & MCP · TypeScript · Python · Linux
 
 <!-- BLOG-POST-LIST:START -->
 <!-- BLOG-POST-LIST:END -->
