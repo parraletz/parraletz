@@ -18,25 +18,23 @@
 
 ## 🌵 ~/about
 
-```bash
-$ whoami
-Platform Engineer · Querétaro, México 🇲🇽
+`$ whoami`<br>
+**Platform Engineer · Querétaro, México 🇲🇽**
 
-$ cat ~/profile.toml
-focus    = ["Kubernetes", "AWS", "GitOps", "Observability", "Developer Experience"]
-ai       = ["MCP", "AI Agents", "Amazon Bedrock", "kagent", "MLOps"]
-learning = ["NestJS", "Generative AI", "Rust"]
-linux    = "10+ years of GNU/Linux · a bias for automation"
-palette  = "Penamiller — the sunset between Peñamiller and Pinal de Amoles"
-motto    = "Res publica non dominetur"
-```
+I build and modernize cloud-native platforms — Kubernetes, AWS, GitOps, observability and the developer experience on top. **10+ years with GNU/Linux**, a bias for automation, and a belief in *res publica non dominetur*.
+
+`$ cat ~/focus`
+
+| **Platform** | Kubernetes · AWS · GitOps · Observability · Developer Experience |
+| **AI systems** | AI agents · MCP · Amazon Bedrock · kagent · MLOps |
+| **Exploring** | NestJS · Generative AI · Rust |
 
 **contributing** → [Kubernetes docs](https://github.com/kubernetes/website) · Spanish translation<br>
 **community** → Organizer, [Cloud Native Querétaro](https://community.cncf.io/cloud-native-queretaro/)<br>
 **writing** → [blog](https://parraletz.dev/blog) · [AWS](https://community.aws/@parraletz) · [dev.to](https://dev.to/parraletz)<br>
 **contact** → [CV](https://parraletz.dev/cv) · [email](mailto:parraletz@gmail.com)
 
-**Topics:** Kubernetes · AWS · SRE · Observability · AI Agents & MCP · TypeScript · Python · Linux
+*Penamiller takes its colors from the sunset between Peñamiller and Pinal de Amoles.*
 
 <!-- BLOG-POST-LIST:START -->
 <!-- BLOG-POST-LIST:END -->
