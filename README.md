@@ -31,12 +31,19 @@ palette  = "Penamiller — the sunset between Peñamiller and Pinal de Amoles"
 motto    = "Res publica non dominetur"
 ```
 
-**contributing** → [Kubernetes docs](https://github.com/kubernetes/website) · Spanish translation<br>
-**community** → Organizer, [Cloud Native Querétaro](https://community.cncf.io/cloud-native-queretaro/)<br>
-**writing** → [blog](https://parraletz.dev/blog) · [AWS](https://community.aws/@parraletz) · [dev.to](https://dev.to/parraletz)<br>
-**contact** → [CV](https://parraletz.dev/cv) · [email](mailto:parraletz@gmail.com)
+**01 / COMMUNITY**<br>
+`CNCF Ambassador` · `AWS Community Builder` · `Staff, AWS User Group Querétaro` · Organizer, [Cloud Native Querétaro](https://community.cncf.io/cloud-native-queretaro/)
 
-**Topics:** Kubernetes · AWS · SRE · Observability · AI Agents & MCP · TypeScript · Python · Linux
+**02 / OPEN SOURCE**<br>
+[Kubernetes documentation](https://github.com/kubernetes/website) · Spanish translation
+
+**03 / WRITING**<br>
+[parraletz.dev/blog](https://parraletz.dev/blog) · [AWS Community](https://community.aws/@parraletz) · [dev.to](https://dev.to/parraletz)
+
+**04 / FIND ME**<br>
+[CV](https://parraletz.dev/cv) · [Email](mailto:parraletz@gmail.com)
+
+**FOCUS** · Kubernetes · AWS · SRE · Observability · AI Agents & MCP · TypeScript · Python · Linux
 
 <!-- BLOG-POST-LIST:START -->
 <!-- BLOG-POST-LIST:END -->
