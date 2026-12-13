@@ -53,7 +53,7 @@ motto    = "Res publica non dominetur"
 ```bash
 $ cat ~/tech-stack/ai.toml
 ```
-<p align="center"><img src="./assets/stack-ai.svg" width="100%" alt="AI and agent skills"/></p>
+<p align="center"><img src="./assets/stack-ai-v2.svg" width="100%" alt="AI and agent skills"/></p>
 
 ```bash
 $ cat ~/tech-stack/cloud.toml
